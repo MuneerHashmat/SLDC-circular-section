@@ -10,6 +10,8 @@ body {
   width: 1000px;
   height: 1000px;
   position: relative;
+  font-family: "Roboto";
+  color: #232770;
 }
 
 .sdlc-wrapper .circle-1 {
@@ -22,8 +24,8 @@ body {
 }
 
 .sdlc-wrapper .circle-1 .circle-2 {
-  width: 800px;
-  height: 800px;
+  width: 825px;
+  height: 825px;
   border-radius: 50%;
   position: absolute;
   top: 50%;
@@ -61,6 +63,18 @@ body {
 }
 
 .hexagon h3 {
+  font-weight: 600;
+  font-size: 18px;
+  color: #232770;
+}
+
+.click-item h4 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #232770;
+}
+
+.hexagon h3 {
   text-align: center;
 }
 
@@ -71,7 +85,7 @@ body {
   left: 50%;
   transform: translate(-50%, -50%) rotate(calc(360deg / 6 * var(--a)))
     translate(170px);
-  width: 200px;
+  width: 130px;
   cursor: pointer;
 }
 
@@ -95,22 +109,23 @@ body {
   left: 50%;
   transform: translate(-50%, -50%) rotate(calc(360deg / 6 * var(--b)))
     translate(325px);
-  width: 150px;
+  width: 180px;
   text-align: center;
-  font-size: 18px;
+  font-size: 16px;
+  font-weight: 500;
 }
 
-.text-item p{
-   transform: rotate(calc(-360deg / 6 * var(--b)));
+.text-item p {
+  transform: rotate(calc(-360deg / 6 * var(--b)));
 }
 
-.icons-item{
-   position: absolute;
+.icons-item {
+  position: absolute;
   z-index: 1000;
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%) rotate(calc(360deg / 6 * var(--c)))
-    translate(450px);
+    translate(460px);
   text-align: center;
   width: 100px;
   display: flex;
@@ -119,6 +134,45 @@ body {
   flex-wrap: wrap;
 }
 
-.icons-item img{
+.icons-item img {
   transform: rotate(calc(-360deg / 6 * var(--c)));
+}
+
+.line {
+  width: 500px;
+  height: 4px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: -1;
+}
+
+.line-1 {
+  transform: translate(-50%, -50%) rotate(270deg) translateX(250px)
+    translateY(-17px);
+}
+
+.line-2 {
+  transform: translate(-50%, -50%) rotate(335deg) translateX(250px)
+    translateY(-14px);
+}
+
+.line-3 {
+  transform: translate(-50%, -50%) rotate(45deg) translateX(250px)
+    translateY(-46px);
+}
+
+.line-4 {
+  transform: translate(-50%, -50%) rotate(90deg) translateX(250px)
+    translateY(-17px);
+}
+
+.line-5 {
+  transform: translate(-50%, -50%) rotate(135deg) translateX(250px)
+    translateY(12px);
+}
+
+.line-6 {
+  transform: translate(-50%, -50%) rotate(210deg) translateX(250px)
+    translateY(-26px);
 }
